@@ -45,6 +45,9 @@
 <body>
 
   <div class="login-box">
+    <p style="font-size: 13px; color: #777; margin-bottom: 12px;">
+    Der Zugangscode entspricht dem Datum, an dem das Bild aufgenommen wurde.
+    </p>
     <h2>Zugangscode</h2>
     <input type="password" id="code" maxlength="6" placeholder="••••••">
     <button onclick="checkCode()">Login</button>
@@ -52,7 +55,7 @@
   </div>
 
   <script>
-    const correctCode = "123456"; // ← HIER deinen Code ändern
+    const correctCode = "200425"; 
 
     function checkCode() {
       const input = document.getElementById("code").value;
